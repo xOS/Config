@@ -44,6 +44,7 @@ apache.uvigo.es
 apache.website-solution.net
 api-updates.orbstack.dev
 app-updates.agilebits.com
+apt.armbian.com
 apt.izzysoft.de
 apt.tetaneutral.net
 apt.xpipe.io
@@ -71,6 +72,7 @@ autoupdate.termius.com
 .autoupdatesvc.delivery.autodesk.com
 az764295.vo.msecnd.net
 b2.mcarchive.net
+beta.armbian.com
 bigfiles.virustotal.com
 binaries.prisma.sh
 blizzard.gcdn.cloudn.co.kr
@@ -687,6 +689,7 @@ gimp.astra.in.ua
 gimp.ca
 gimp.ip-connect.info
 gimp.ip-connect.vn.ua
+github.armbian.com
 glua.ua.pt
 gnu.askapache.com
 gnu.c3sl.ufpr.br
@@ -1803,6 +1806,7 @@ s3.teckids.org
 .s3.us-west-1.amazonaws.com
 .s3.us-west-2.amazonaws.com
 .s3.yandex.net
+.sbcmirror.org
 searchcpan.org
 security.debian.org
 security.ubuntu.com
