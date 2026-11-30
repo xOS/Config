@@ -192,7 +192,6 @@ DOMAIN-WILDCARD,*monitor.qq.com
 DOMAIN-WILDCARD,*mi.gdt.qq.com
 DOMAIN-WILDCARD,apm*.pinduoduo.com
 DOMAIN-WILDCARD,th-*.pinduoduo.com
-DOMAIN-WILDCARD,dlied*sdk.myapp.com
 DOMAIN-WILDCARD,log-*.snssdk.com
 DOMAIN-WILDCARD,log*-misc-*.amemv.com
 DOMAIN-WILDCARD,rtlog*-applog-*.amemv.com
