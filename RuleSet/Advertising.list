@@ -582,7 +582,6 @@ DOMAIN-WILDCARD,eclog*-*.cafe24.com
 DOMAIN-WILDCARD,ecommerce-events*.adscale.com
 DOMAIN-WILDCARD,eflbundles.*.com.tr
 DOMAIN-WILDCARD,embed-v*.sided.co
-DOMAIN-WILDCARD,ember-relay.quartz-meadow-cdn-*.workers.dev
 DOMAIN-WILDCARD,etargetnet.*.hu
 DOMAIN-WILDCARD,eum*.instana.io
 DOMAIN-WILDCARD,event.*.karrotmarket.com
@@ -671,7 +670,6 @@ DOMAIN-WILDCARD,lt*.tritondigital.com
 DOMAIN-WILDCARD,maas-*.phunware.com
 DOMAIN-WILDCARD,mapi-log.qoo*.jp
 DOMAIN-WILDCARD,maple-grid.quartz-meadow-cdn-*.workers.dev
-DOMAIN-WILDCARD,maple-grid.quiet-amber-cdn-*.workers.dev
 DOMAIN-WILDCARD,marketplace-*.hyprmx.com
 DOMAIN-WILDCARD,matomo-demo-*.amazonaws.com
 DOMAIN-WILDCARD,matomo.*.vn
