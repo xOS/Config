@@ -189,7 +189,6 @@ DOMAIN,dns.google
 DOMAIN-KEYWORD,httpdns
 DOMAIN-KEYWORD,hdns
 DOMAIN-KEYWORD,nationalfraudcenterhicore
-DOMAIN,wetype.weixin.qq.com
 DOMAIN,yyapp-httpdns.gslb.yy.com
 DOMAIN,union-httpdns.gslb.yy.com
 DOMAIN,httpdns-v6.gslb.yy.com
