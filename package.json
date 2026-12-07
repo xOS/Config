@@ -14,7 +14,7 @@
   "dependencies": {
     "@adguard/hostlist-compiler": "^3.0.0",
     "@sindresorhus/slugify": "^4.0.1",
-    "axios": "1.21.1",
+    "axios": "1.22.0",
     "fs-extra": "^11.4.1"
   },
   "resolutions": {
