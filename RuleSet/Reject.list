@@ -30,11 +30,8 @@ DOMAIN,appboot.netflix.com
 
 # > 屏蔽 QUIC
 AND,((DOMAIN-KEYWORD,instagram),(PROTOCOL,QUIC))
-
 AND,((DOMAIN-SUFFIX,googleapis.com),(PROTOCOL,QUIC))
-
 AND,((OR,((DOMAIN-WILDCARD,*-my.sharepoint.com),(DOMAIN,my.microsoftpersonalcontent.com))),(PROTOCOL,QUIC))
-
 AND,((OR,((DOMAIN-SUFFIX,iosapps.itunes.apple.com),(DOMAIN-SUFFIX,updates.cdn-apple.com),(DOMAIN-KEYWORD,icloud-content))),(PROTOCOL,QUIC))
 
 # > 屏蔽 HTTP DNS
@@ -184,6 +181,11 @@ IP-CIDR6,2402:4e00:1200:ed00:0:9089:6dac:96b6/128,no-resolve
 DOMAIN,mozilla.cloudflare-dns.com
 DOMAIN,dns.google.com
 DOMAIN,dns.google
+
+# > Apple 基站定位
+DOMAIN-SUFFIX,gs-loc.apple.com
+DOMAIN-SUFFIX,gs-loc-cn.apple.com
+DOMAIN-KEYWORD,gs-loc
 
 # > 其它
 DOMAIN-KEYWORD,httpdns
