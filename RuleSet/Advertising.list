@@ -530,6 +530,7 @@ DOMAIN-WILDCARD,browser-intake-*-datadoghq.com
 DOMAIN-WILDCARD,btn.createsend*.com
 DOMAIN-WILDCARD,c*hit.zerkalo.io
 DOMAIN-WILDCARD,cas.*.criteo.com
+DOMAIN-WILDCARD,ccm*.hamburg-magazin.de
 DOMAIN-WILDCARD,cdn-*.gravityfield.ai
 DOMAIN-WILDCARD,cdn-adn-*.rayjump.com
 DOMAIN-WILDCARD,cdn*.pdmntn.com
