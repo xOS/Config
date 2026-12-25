@@ -183,9 +183,9 @@ DOMAIN,dns.google.com
 DOMAIN,dns.google
 
 # > Apple 基站定位
-DOMAIN-SUFFIX,gs-loc.apple.com
-DOMAIN-SUFFIX,gs-loc-cn.apple.com
-DOMAIN-KEYWORD,gs-loc
+//DOMAIN-SUFFIX,gs-loc.apple.com
+//DOMAIN-SUFFIX,gs-loc-cn.apple.com
+//DOMAIN-KEYWORD,gs-loc
 
 # > 其它
 DOMAIN-KEYWORD,httpdns
